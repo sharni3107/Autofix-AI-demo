@@ -1,0 +1,6 @@
+{
+  "incident_id": "INC-0017",
+  "endpoint": "POST /api/users",
+  "error": "500 Internal Server Error",
+  "stack_trace": "Traceback (most recent call last):\n  File \"app/routes/users.py\", line 8, in create_user\n    User.username == username\nAttributeError: type object 'User' has no attribute 'username'"
+}
